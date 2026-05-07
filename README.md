@@ -1,164 +1,44 @@
-# Syslog Solution LLC - Unified Repository
+# Syslog Solution LLC - Master Repository
 
-## 🏢 About Syslog Solution LLC
+## Overview
+This repository serves as the central source of truth for all Syslog Solution LLC code, documentation, and infrastructure configurations. It consolidates business strategy, technical architecture, client project templates, and automated tooling into a single, organized structure.
 
-Syslog Solution LLC is a technology consulting firm specializing in:
-- **AI Automation & Agent Development** - Custom AI workflows and multi-agent systems
-- **Cloud Infrastructure** - AWS, Proxmox, and hybrid cloud solutions
-- **Business Process Optimization** - Automation of repetitive tasks and workflows
-- **Ghana Market Focus** - Localized solutions for Ghanaian businesses
-
-## 📁 Repository Structure
-
-This repository contains everything needed to run Syslog Solution LLC:
-
+## Repository Structure
 ```
 syslogsolution/
-├── documentation/          # Business and technical documentation
-├── infrastructure/         # Infrastructure as Code (Terraform, Ansible)
-├── customers/             # Customer projects and templates
-├── scripts/               # Deployment and maintenance scripts
-├── tests/                 # Test suites and validation
-└── tools/                 # Development tools and utilities
+├── documentation/      # Business strategy, client onboarding, and operational procedures
+├── infrastructure/     # Terraform configs (AWS Org), Proxmox cluster setups, and deployment scripts
+├── applications/       # Python scripts, AI agent frameworks, whitepapers, and client analysis tools
+├── assets/             # Brand assets, logos, and SVG graphics
+└── scripts/            # Automation scripts, setup utilities, and maintenance tools
 ```
 
-## 🚀 Quick Start
+## Getting Started
+1. **Clone the repository:**
+   ```bash
+   git clone <local-path> ~/syslogsolution
+   ```
+2. **Review the documentation:**
+   - Start with `documentation/01-business-strategy/` for the business vision.
+   - Check `documentation/02-technical-architecture/` for infrastructure and AI agent setups.
+3. **Infrastructure Setup:**
+   - Navigate to `infrastructure/aws-org/` for AWS Organization Terraform configs.
+   - Use `scripts/` for Proxmox and GPU setup utilities.
 
-### For Team Members
-1. **Read the documentation** - Start with `documentation/01-business-strategy/`
-2. **Set up development environment** - Follow `documentation/05-development/`
-3. **Review customer projects** - Check `customers/templates/` for examples
+## Security & Best Practices
+- **Never commit secrets:** The `.gitignore` strictly excludes `.env`, `.pem`, `.key`, and state files.
+- **Branching Strategy:** Use feature branches for new client projects or infrastructure changes.
+- **Documentation First:** All code changes should be accompanied by updated documentation.
 
-### For Infrastructure Deployment
-```bash
-cd infrastructure/aws-org/
-terraform init
-terraform plan
-terraform apply
-```
+## Maintenance
+- Regularly sync with the Hermes Agent workspace for automation scripts.
+- Update the `infrastructure/` directory as the Proxmox cluster and AWS environment evolve.
+- Archive completed client projects in `documentation/` after onboarding.
 
-### For Customer Project Creation
-```bash
-# Use the project template
-cp -r customers/templates/ai-agent-basic/ customers/active/new-client-project/
-```
+## Contact
+For issues or contributions:
+- Email: jerome@sysloggh.com
+- Telegram: @mejerome19
 
-## 📚 Documentation Index
-
-### Business Strategy (`documentation/01-business-strategy/`)
-- Business vision and mission
-- Market analysis and positioning
-- Financial projections and pricing
-- Pitch decks and marketing materials
-
-### Technical Architecture (`documentation/02-technical-architecture/`)
-- Infrastructure overview and diagrams
-- AI agents framework documentation
-- Deployment standards and procedures
-- Security and compliance guidelines
-
-### Operations (`documentation/03-operations/`)
-- Client onboarding process
-- Support and maintenance procedures
-- Incident response and escalation
-- Quality assurance and testing
-
-### Customer Portal (`documentation/04-customer-portal/`)
-- Getting started guides
-- API documentation and examples
-- FAQ and troubleshooting
-- Service level agreements
-
-### Development (`documentation/05-development/`)
-- Coding standards and best practices
-- Git workflow and branching strategy
-- Testing framework and guidelines
-- Deployment checklist
-
-## 🛠️ Infrastructure
-
-### AWS Organization (`infrastructure/aws-org/`)
-- Complete AWS Organization setup with Terraform
-- Multi-account structure (Management, Security, Workloads, Sandbox)
-- IAM users, groups, and policies
-- Billing alerts and monitoring
-
-### Proxmox Cluster (`infrastructure/proxmox/`)
-- Homelab infrastructure automation
-- GPU passthrough configuration
-- Backup and recovery procedures
-- Network and storage configuration
-
-### AI Platform (`infrastructure/ai-platform/`)
-- AWS Bedrock and SageMaker setup
-- RAG (Retrieval Augmented Generation) pipelines
-- Multi-agent orchestration
-- Model deployment and monitoring
-
-## 👥 Customer Management
-
-### Project Templates (`customers/templates/`)
-- **ai-agent-basic/** - Basic AI agent implementation
-- **data-pipeline/** - Data engineering and ETL pipelines
-- **website-migration/** - Website migration and optimization
-- **cloud-optimization/** - Cloud cost and performance optimization
-
-### Active Projects (`customers/active/`)
-- Current customer engagements
-- Project documentation and status
-- Delivery timelines and milestones
-
-### Archived Projects (`customers/archived/`)
-- Completed customer projects
-- Lessons learned and case studies
-- Reference implementations
-
-## 🔧 Development Tools
-
-### Scripts (`scripts/`)
-- Deployment and provisioning scripts
-- Monitoring and health checks
-- Backup and maintenance utilities
-- Environment setup scripts
-
-### Tests (`tests/`)
-- Infrastructure validation tests
-- Integration and end-to-end tests
-- Performance and load testing
-- Security scanning
-
-### Tools (`tools/`)
-- Code generators and templates
-- Migration and conversion utilities
-- Local development environment
-- Pre-commit hooks and linters
-
-## 🤝 Contributing
-
-### For Team Members
-1. Follow the coding standards in `documentation/05-development/`
-2. Use the git workflow described in the development documentation
-3. Submit pull requests for review
-4. Update documentation when making changes
-
-### For External Contributors
-This repository contains proprietary business information. External contributions are not currently accepted.
-
-## 📞 Contact & Support
-
-- **Business Email**: jerome@sysloggh.com
-- **Technical Support**: @mejerome19 (Telegram)
-- **Website**: https://sysloggh.com (Coming Soon)
-- **Location**: Accra, Ghana
-
-## ⚖️ License & Usage
-
-This repository contains proprietary information of Syslog Solution LLC. All rights reserved.
-
-Unauthorized copying, distribution, or use of this repository's contents is prohibited.
-
----
-
-**Last Updated**: April 2026  
-**Version**: 1.0.0  
-**Maintained by**: Jerome Tabiri, Syslog Solution LLC
+## License
+Proprietary to Syslog Solution LLC. All rights reserved.

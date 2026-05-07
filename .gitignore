@@ -85,3 +85,5 @@ Desktop.ini
 # Project specific
 .hermes/
 hermes-workspace/
+*.pyc
+__pycache__/
